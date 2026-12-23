@@ -1,0 +1,128 @@
+# PastLantern command-line tool (genealogyctl)
+
+`genealogyctl` is PastLantern’s command-line tool (CLI). Use it in Terminal, in a script, or let an AI agent use it. It can do nearly everything the app does with your library: search, draw charts, add people and photos, import and export a tree, undo and back up.
+
+You don’t need it to use PastLantern. It comes with the app, and it runs on your Mac.
+
+Full reference: <https://pastlantern.com/cli/> (also in [Français](https://pastlantern.com/fr/cli/) and [简体中文](https://pastlantern.com/zh/cli/))
+
+## Install it
+
+1. In PastLantern, open **Settings → Command Line** and choose **Install…**
+2. Pick a folder where Terminal looks for tools, such as `/usr/local/bin`. If your Mac asks for administrator rights, PastLantern gives you one line to paste into Terminal.
+3. Open Terminal and check that it answers:
+
+```sh
+genealogyctl --version
+genealogyctl library status
+```
+
+It follows the app’s updates. The same settings show its full path, for a script or an agent that needs it without installing anything.
+
+## Before you start
+
+- **Which library:** it uses the one you last opened in PastLantern. To use another, add `--library` and its path to a command, or set `GENEALOGY_LIBRARY`.
+- **Reading or changing:** you can read while PastLantern is open. To make changes, first choose **Close Library** in the app’s File menu.
+- **IDs:** people, documents and events are named by an ID. Search prints it. In the examples, replace the words in capitals, such as `PERSON_ID`.
+- **Help:** add `--help` to any command. The tool answers in English.
+
+The names and places in the examples below, such as Marie Martin, Lisieux, Rouen and Martin, are fictional examples.
+
+```sh
+genealogyctl library locate
+genealogyctl library status --library ~/Documents/Martin.genealogylibrary
+genealogyctl help research search
+```
+
+## What you can do
+
+### Find people and records
+
+```sh
+genealogyctl research search "Marie Martin"
+genealogyctl research search-all "Lisieux" --kind places --kind documents
+genealogyctl research person PERSON_ID
+genealogyctl research relatives PERSON_ID --generations 8
+genealogyctl research relationship PERSON_ID OTHER_ID
+```
+
+### Draw charts and write reports
+
+Save a family tree, a relationship, a life or DNA matches as a picture or a PDF. Charts and reports come in English, French or Chinese, with `--language`.
+
+```sh
+genealogyctl chart tree PERSON_ID --up 3 --output ~/Desktop/family.pdf
+genealogyctl chart relationship PERSON_ID OTHER_ID --output ~/Desktop/cousins.png
+genealogyctl chart timeline PERSON_ID --output ~/Desktop/life.png
+genealogyctl research report PERSON_ID --output ~/Desktop/marie.md
+```
+
+### Add people and events
+
+```sh
+genealogyctl research entry person --given Marie --surname Martin --sex F \
+  --birth "12 May 1890" --birth-place Lisieux
+genealogyctl research entry link --person CHILD_ID --to PARENT_ID --role parent
+genealogyctl research entry event --person PERSON_ID --kind occupation \
+  --date 1911 --place Rouen --description seamstress
+```
+
+### Add photos and documents
+
+PastLantern keeps its own copy, and your file stays where it is. New documents wait in your Inbox until you file them.
+
+```sh
+genealogyctl document import ~/Scans/wedding.jpg --title "The wedding in Lisieux"
+genealogyctl document list --kind photo --order newest
+```
+
+### Bring in or export a family tree
+
+A GEDCOM or Gramps file is added in steps, so you can see what would change before anything does. Make a backup first: an import can’t be undone.
+
+```sh
+genealogyctl export ~/Desktop/for-paul --preset share
+genealogyctl export ~/Desktop/everything --format gramps-xml --copy-media
+```
+
+`--preset share` prepares a copy you can give away: it leaves out living people and everything under a sensitive tag.
+
+### See what to look for next
+
+```sh
+genealogyctl research gaps PERSON_ID
+genealogyctl research consistency
+genealogyctl completeness
+```
+
+### Fix a mistake, undo, back up
+
+Every change is kept in History, with what made it. Most changes can be undone in History; imports cannot. A backup holds the whole library, photos and documents included.
+
+```sh
+genealogyctl history --since 24h
+genealogyctl undo OPERATION_ID --preview
+genealogyctl library backup "/Volumes/Backup/Martin $(date +%Y-%m-%d)"
+genealogyctl library verify --documents
+```
+
+## With an AI agent
+
+Agents that work in Terminal, like Claude Code and Codex, can use the tool for you. An agent has the same access as you: it can read the whole library and make most changes without asking. Its provider may receive what it reads. Use one you trust, and make a backup first.
+
+What an agent changes is marked in History as made from the command line, so you can see it. Most changes can be undone in History; imports cannot.
+
+To choose what an assistant can read and approve each change yourself, connect it through [MCP](mcp.md) instead.
+
+## In a script
+
+- **Results** are printed as JSON, so another tool can read them.
+- **Long lists** come in pages. When the result has a `nextCursor`, pass it back with `--cursor`.
+- **Errors** are one JSON object on standard error, with a code that stays the same and a message to read. The exit status is not 0.
+
+```sh
+genealogyctl research search Martin | jq -r '.people[].personID'
+genealogyctl describe --section errors
+```
+
+Every command is listed with its options at <https://pastlantern.com/cli/>.

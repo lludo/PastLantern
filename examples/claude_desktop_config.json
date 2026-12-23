@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "pastlantern": {
+      "command": "/Applications/Genealogy.app/Contents/Helpers/genealogyctl",
+      "args": [
+        "mcp",
+        "--library",
+        "/Users/you/Family.genealogylibrary"
+      ],
+      "env": {
+        "GENEALOGY_MCP_TOKEN": "plk_…"
+      }
+    }
+  }
+}
