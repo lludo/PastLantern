@@ -57,15 +57,24 @@ Full guide: [docs/cli.md](docs/cli.md) · <https://pastlantern.com/cli/>
 - PastLantern works without an AI assistant. If you connect an assistant through MCP, you choose what it may read. An AI agent using the command-line tool (`genealogyctl`) can read your whole library and make most changes directly. In both cases, its provider may receive what it reads.
 - Privacy policy: <https://pastlantern.com/privacy/>
 
-## Documentation
+## Guides and documentation
 
-- Website: <https://pastlantern.com/>
-- Help: <https://pastlantern.com/help/>
-- MCP server: <https://pastlantern.com/mcp/> (also in [Français](https://pastlantern.com/fr/mcp/) and [简体中文](https://pastlantern.com/zh/mcp/))
-- Command-line tool: <https://pastlantern.com/cli/>
-- Prompts for Claude and Codex: <https://pastlantern.com/ai/>
-- Guides: <https://pastlantern.com/guides/>
-- Pricing: <https://pastlantern.com/buy/>
+Guides on the PastLantern website:
+
+- [Family history guides](https://pastlantern.com/guides/): all the guides in one place.
+  - [Import a GEDCOM family tree on Mac](https://pastlantern.com/guides/import-gedcom/)
+  - [Organize and identify old family photos](https://pastlantern.com/guides/old-family-photos/)
+  - [Transcribe handwritten family records](https://pastlantern.com/guides/handwritten-records/)
+- [Help and FAQ](https://pastlantern.com/help/): download, getting started, backups, updates and connecting an AI assistant.
+- [Prompts for Claude, Codex and your family tree](https://pastlantern.com/ai/): what to type, how to check the answer, and how assistants and command-line agents differ on approvals and privacy.
+- [Pricing and refunds](https://pastlantern.com/buy/)
+- [Press kit](https://pastlantern.com/press/): logo, app icon and screenshots.
+
+MCP and command-line guides:
+
+- [MCP server guide](docs/mcp.md), also on the website: <https://pastlantern.com/mcp/> (also in [Français](https://pastlantern.com/fr/mcp/) and [简体中文](https://pastlantern.com/zh/mcp/))
+- [Command-line tool guide](docs/cli.md), also on the website: <https://pastlantern.com/cli/>
+- Website home page: <https://pastlantern.com/>
 
 ## Issues and feedback
 
