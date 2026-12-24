@@ -12,7 +12,7 @@ This repository holds the **public documentation** for PastLantern and **ready-t
 
 ### Releases
 
-Mac builds are distributed from [pastlantern.com](https://pastlantern.com/help/#download). When builds are published here, they will appear on the [Releases](https://github.com/lludo/PastLantern/releases) page of this repository.
+Public Mac builds are published on the [Releases](https://github.com/lludo/PastLantern/releases) page of this repository. The latest release is [1.0.1](https://github.com/lludo/PastLantern/releases/tag/1.0.1). [1.0.0](https://github.com/lludo/PastLantern/releases/tag/1.0.0) is also published. You can also download PastLantern from [pastlantern.com](https://pastlantern.com/help/#download).
 
 ## Requirements and pricing
 
