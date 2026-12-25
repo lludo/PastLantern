@@ -1,8 +1,124 @@
-# PastLantern — Genealogy
+<h1 align="center">
+  <a href="https://pastlantern.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
+      <img src="assets/logo-light.png" alt="PastLantern — Genealogy" width="320">
+    </picture>
+  </a>
+</h1>
 
-[PastLantern — Genealogy](https://pastlantern.com/) is a native genealogy and family tree app for Mac. Your tree, records, photos, DNA matches and family stories live together in one library on your Mac. PastLantern finds the faces, checks the tree and shows what to look for next. Then, if you like, you can connect your own AI assistant.
+<h3 align="center">Don’t just keep your family history. Discover it.</h3>
+
+<p align="center">
+  A native genealogy and family tree app for Mac.<br>
+  Your tree, records, photos, DNA matches and family stories, together in one library on your Mac.
+</p>
+
+<p align="center">
+  <a href="https://pastlantern.com/help/#download"><strong>Download for Mac</strong></a> ·
+  <a href="https://pastlantern.com/">Website</a> ·
+  <a href="https://pastlantern.com/guides/">Guides</a> ·
+  <a href="https://pastlantern.com/releases/">Release notes</a> ·
+  <a href="https://pastlantern.com/help/">Help</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/lludo/PastLantern/releases/latest"><img src="https://img.shields.io/github/v/release/lludo/PastLantern?label=release&color=3f6b4a" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/macOS-26%2B%20%C2%B7%20Apple%20silicon-3f6b4a" alt="macOS 26 or later on Apple silicon">
+  <img src="https://img.shields.io/badge/English%20%C2%B7%20Fran%C3%A7ais%20%C2%B7%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-3f6b4a" alt="English, French and Simplified Chinese">
+</p>
+
+<p align="center">
+  <a href="https://pastlantern.com/">
+<picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/screens/tree-family-dark.webp">
+      <img src="assets/screens/tree-family-light.webp" alt="The Family tree view in PastLantern, with a quick look at the selected person">
+    </picture>
+  </a>
+</p>
+
+PastLantern finds the faces, checks the tree and shows what to look for next. Then, if you like, you can connect your own AI assistant.
 
 This repository holds the **public documentation** for PastLantern and **ready-to-copy configuration examples** for its built-in MCP server and command-line tool. It contains no application source code. The MCP server and the command-line tool are part of the PastLantern app; there is nothing to install from this repository.
+
+## A quick tour
+
+<p align="center">
+  <a href="assets/tour.mp4"><img src="assets/tour.webp" alt="A 20-second tour of PastLantern: the family tree, the library of records and photos, automatic checks, faces in a painting, a source passage and DNA connections" width="900"></a>
+</p>
+
+<p align="center"><sub>The same tour as a <a href="assets/tour.mp4">video</a>.</sub></p>
+
+## What it looks like
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://pastlantern.com/#everything"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/documents-dark.webp">
+  <img src="assets/screens/documents-light.webp" alt="The library with photos, records, books and reports in one grid">
+</picture></a>
+      <p><strong>Every record, every photo, every memory.</strong><br>Scans, photos, books and reports sit in one library, beside the people they are about.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pastlantern.com/#photos"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/photo-faces-dark.webp">
+  <img src="assets/screens/photo-faces-light.webp" alt="Faces found in a group picture, with a name or a maybe for each">
+</picture></a>
+      <p><strong>Who is that in the back row?</strong><br>PastLantern finds the faces. You name them, or mark one as a maybe until you are sure.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://pastlantern.com/#research"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/research-consistency-dark.webp">
+  <img src="assets/screens/research-consistency-light.webp" alt="Consistency checks listing what does not add up in the tree">
+</picture></a>
+      <p><strong>It notices what doesn’t add up.</strong><br>More than 40 automatic checks read the whole tree. You decide what each finding means.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pastlantern.com/#research"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/research-questions-dark.webp">
+  <img src="assets/screens/research-questions-light.webp" alt="Open research questions grouped by who can answer them">
+</picture></a>
+      <p><strong>Know who to ask.</strong><br>Open questions are grouped by the relative or archive that can answer them.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://pastlantern.com/#records"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/fact-source-dark.webp">
+  <img src="assets/screens/fact-source-light.webp" alt="A fact opened on the exact passage of the record that supports it">
+</picture></a>
+      <p><strong>Go straight to the passage.</strong><br>Open a fact to see the record, the photo or the person it rests on.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pastlantern.com/#dna"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/dna-connections-dark.webp">
+  <img src="assets/screens/dna-connections-light.webp" alt="DNA matches drawn as connections to people in the tree">
+</picture></a>
+      <p><strong>Which branch do you share?</strong><br>Follow reported DNA matches back to the people in your tree.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://pastlantern.com/#together"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/quick-note-dark.webp">
+  <img src="assets/screens/quick-note-light.webp" alt="A Quick Note taken over a picture while a relative talks">
+</picture></a>
+      <p><strong>Listen now. Sort it out later.</strong><br>Take a Quick Note while a relative talks, with their name on what they told you.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pastlantern.com/#ai"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screens/research-review-dark.webp">
+  <img src="assets/screens/research-review-light.webp" alt="A suggestion waiting in Research, Review to be confirmed or rejected">
+</picture></a>
+      <p><strong>Help that suggests; you decide.</strong><br>A suggestion, from the app or from an assistant you connect, waits for your review.</p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>The screens show our sample family, the Greek gods. The dates are made up. The pictures are public-domain or openly licensed works held by museums and libraries.</sub></p>
 
 ## Download
 
