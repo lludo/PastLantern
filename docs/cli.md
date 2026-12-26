@@ -4,7 +4,7 @@
 
 You don’t need it to use PastLantern. It comes with the app, and it runs on your Mac.
 
-Full reference: <https://pastlantern.com/cli/> (also in [Français](https://pastlantern.com/fr/cli/) and [简体中文](https://pastlantern.com/zh/cli/))
+Full reference: <https://pastlantern.com/cli/> (also in [Dansk](https://pastlantern.com/da/cli/), [Deutsch](https://pastlantern.com/de/cli/), [Español](https://pastlantern.com/es/cli/), [Français](https://pastlantern.com/fr/cli/), [Italiano](https://pastlantern.com/it/cli/), [Nederlands](https://pastlantern.com/nl/cli/), [Norsk](https://pastlantern.com/nb/cli/), [Português (Brasil)](https://pastlantern.com/pt/cli/), [Svenska](https://pastlantern.com/sv/cli/) and [简体中文](https://pastlantern.com/zh/cli/))
 
 ## Upgrading to 1.0.2
 

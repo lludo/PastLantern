@@ -191,7 +191,7 @@ Guides on the PastLantern website:
 
 MCP and command-line guides:
 
-- [MCP server guide](docs/mcp.md), also on the website: <https://pastlantern.com/mcp/> (also in [Français](https://pastlantern.com/fr/mcp/) and [简体中文](https://pastlantern.com/zh/mcp/))
+- [MCP server guide](docs/mcp.md), also on the website: <https://pastlantern.com/mcp/> (also in [Dansk](https://pastlantern.com/da/mcp/), [Deutsch](https://pastlantern.com/de/mcp/), [Español](https://pastlantern.com/es/mcp/), [Français](https://pastlantern.com/fr/mcp/), [Italiano](https://pastlantern.com/it/mcp/), [Nederlands](https://pastlantern.com/nl/mcp/), [Norsk](https://pastlantern.com/nb/mcp/), [Português (Brasil)](https://pastlantern.com/pt/mcp/), [Svenska](https://pastlantern.com/sv/mcp/) and [简体中文](https://pastlantern.com/zh/mcp/))
 - [Command-line tool guide](docs/cli.md), also on the website: <https://pastlantern.com/cli/>
 - Website home page: <https://pastlantern.com/>
 
