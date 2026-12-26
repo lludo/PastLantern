@@ -123,6 +123,7 @@ This repository holds the **public documentation** for PastLantern and **ready-t
 ## Download
 
 - **Download PastLantern for Mac:** <https://pastlantern.com/help/#download> (direct: <https://pastlantern.com/download/PastLantern.zip>)
+- If the ZIP won’t open, [download the same signed ZIP from GitHub](https://github.com/lludo/PastLantern/releases/latest). Check the file size and SHA-256 on the release page before extracting it.
 - The download currently arrives as a file and app named `Genealogy`. That is PastLantern.
 - No account needed.
 
