@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest an improvement to PastLantern or to this public documentation.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement.
+
+        This repository is public. Please never include your assistant token, private family details, records, photos, DNA matches, or other sensitive documents.
+
+        For help using the app, see [PastLantern Help](https://pastlantern.com/help/).
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem or workflow it helps with
+      description: Describe the problem, missing step, or workflow this would improve.
+      placeholder: What are you trying to do, and what gets in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed idea
+      description: Describe the change you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Optional context
+      description: Anything else that would help, such as a similar flow in another app. Do not include private family data or sensitive documents.
+    validations:
+      required: false
