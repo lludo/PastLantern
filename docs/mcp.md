@@ -9,6 +9,8 @@ PastLantern ships its own MCP (Model Context Protocol) server. The server is par
 - **Prompts for Claude and Codex:** <https://pastlantern.com/ai/>
 - **Command-line tool:** [cli.md](cli.md) · <https://pastlantern.com/cli/>
 
+**Upgrading from 1.0.0 or 1.0.1?** Back up your library with your current version and update every Mac that uses it. PastLantern may reopen it at launch. The first time the app or command-line tool opens it for writing, the library is upgraded in place. Earlier versions cannot open it. See the [1.0.2 release notes](https://pastlantern.com/releases/).
+
 ## Requirements
 
 - A Mac with Apple silicon running macOS 26 or later.
@@ -110,9 +112,16 @@ You do not need to call these yourself; the assistant picks the right one.
 | Charts | `render_tree_slice`, `render_relationship_path`, `render_timeline`, `render_dna_connections` |
 | Suggestions | `describe_update_types`, `propose_change`, `list_my_proposals`, `get_proposal_status`, `withdraw_proposal` |
 | Quick Notes | `list_assigned_notes`, `return_note_result` |
-| Prompts | `research_person`, `break_brick_wall`, `verify_with_sources`, `family_chart`, `quick_notes` |
+| Prompts | `research_person`, `break_brick_wall`, `verify_with_sources`, `family_chart`, `investigate_question`, `quick_notes` |
 
-Resources: `genealogy://guide` (the research guide) and `genealogy://person/{id}`.
+### Working with records
+
+- `get_fact_sources` returns the citations visible to this assistant. An empty list can mean the assistant lacks access to the sources.
+- For a closer look at a page, repeat the `documentId`, `artifactId`, `page` and `pageKey` from `get_document_image`. Give `region` as x, y, width and height in fractions of the upright page, starting at the top left.
+- To check spelling variants in `read_transcription`, pass comma-separated words in `checkTerms`. Choose a `revisionId` if the record has multiple layers. Counts cover one complete layer up to 64 KB.
+- Use the `investigate_question` prompt to continue an open question, review past searches and compare explanations.
+
+The server provides `genealogy://guide` and `genealogy://person/{id}`. For research methods, read `genealogy://skills/lookup`, `genealogy://skills/intake` or `genealogy://skills/review`. Clients that support only tools can pass `skill` to `library_overview`.
 
 ## Privacy and control
 
@@ -120,6 +129,7 @@ Resources: `genealogy://guide` (the research guide) and `genealogy://person/{id}
 - Your assistant’s provider may receive what the assistant reads. If you want the AI processing to happen on your Mac as well, use an assistant whose AI model runs there too.
 - You choose what each assistant may read: people (always on), documents, document images, transcriptions, DNA, and whether it may propose changes.
 - Living people, meaning people marked as living in your library, are protected. A new assistant sees them as a private placeholder by default; you can leave them out entirely, show name and sex only, or show everything.
+- In free text such as notes, questions and titles, PastLantern looks for full names. A first name or address can still be visible.
 - Records you marked private, people and facts under a sensitive tag, and unlinked documents are kept back unless you allow them. Detected faces of people the assistant cannot see are masked in photos.
 - Changes are proposals you review. Accepted changes can be undone in History, and you can pause proposals for an assistant at any time.
 - **Recent Activity** in Settings → Assistants lists each request. **Revoke** stops an assistant at its next request.
