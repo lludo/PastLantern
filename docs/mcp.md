@@ -143,6 +143,7 @@ Privacy policy: <https://pastlantern.com/privacy/>
 | --- | --- |
 | Transports | stdio through `genealogyctl mcp`; Streamable HTTP at `http://127.0.0.1:48625/mcp` with JSON replies (the app shows the address if the port changes) |
 | Protocol versions | `2026-07-28`, `2025-11-25`, `2025-06-18`, `2025-03-26` |
+| Starting a session | With `2026-07-28`, use `server/discover` and send `io.modelcontextprotocol/protocolVersion` and `io.modelcontextprotocol/clientCapabilities` in `params._meta` on every request. The three earlier versions start with `initialize`. |
 | Authentication | One token per assistant: `GENEALOGY_MCP_TOKEN` or `--token` for stdio, `Authorization: Bearer` for HTTP |
 | Permissions | `people`, `documents`, `documentImages`, `transcriptions`, `dna`, `propose` |
 | Limits | 30 proposals an hour, 200 changes per proposal, 500 changes waiting for review |

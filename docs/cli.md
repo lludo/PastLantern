@@ -105,6 +105,15 @@ To resume a register search, use the work ID of the planned search. The command 
 genealogyctl research register-progress PLAN_ID
 ```
 
+### Check the Trash before deleting files
+
+In 1.0.2, a review with `--exclude-tag` can report `hasWork: false` when saved work is hidden. Check the full owner review before deleting anything. If you lost the reply to a move or restore, read the current state before trying again. A repeated request can return `revisionConflict` even if the first one succeeded.
+
+```sh
+genealogyctl call documentTrashReview
+genealogyctl call documentTrashState --set documentID=DOCUMENT_ID
+```
+
 ### Undo a change
 
 History shows what made each change. Preview an undo before applying it. Imports cannot be undone.
