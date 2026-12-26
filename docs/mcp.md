@@ -9,7 +9,7 @@ PastLantern ships its own MCP (Model Context Protocol) server. The server is par
 - **Prompts for Claude and Codex:** <https://pastlantern.com/ai/>
 - **Command-line tool:** [cli.md](cli.md) · <https://pastlantern.com/cli/>
 
-**Upgrading from 1.0.0 or 1.0.1?** Back up your library with your current version and update every Mac that uses it. PastLantern may reopen it at launch. The first time the app or command-line tool opens it for writing, the library is upgraded in place. Earlier versions cannot open it. See the [1.0.2 release notes](https://pastlantern.com/releases/).
+PastLantern 1.0.2 automatically upgrades libraries from 1.0.0 or 1.0.1 the first time it opens them for writing. Use 1.0.2 or later on each Mac that opens the library. See the [1.0.2 release notes](https://pastlantern.com/releases/).
 
 ## Requirements
 

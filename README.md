@@ -14,7 +14,7 @@ This repository holds the **public documentation** for PastLantern and **ready-t
 
 [PastLantern 1.0.2 for Mac](https://github.com/lludo/PastLantern/releases/tag/1.0.2) (build 46) adds a year-by-year Timeline, Quick Notes and guided research. The Documents tab is now called Artifacts. Read the [release notes](https://pastlantern.com/releases/) or browse [all Mac releases](https://github.com/lludo/PastLantern/releases).
 
-**Before updating from 1.0.0 or 1.0.1**, back up your library with your current version. Use a volume that supports exclusive directory creation, such as an APFS volume, for backup and restore. PastLantern refuses exFAT destinations. Update every Mac that uses the library before reopening it. PastLantern can reopen your library at launch. The first time the app or `genealogyctl` opens it for writing, it upgrades the library in place. Earlier versions cannot open the upgraded library.
+PastLantern 1.0.2 automatically upgrades libraries from 1.0.0 or 1.0.1 the first time it opens them for writing. Use 1.0.2 or later on each Mac that opens the library.
 
 ## Requirements and pricing
 

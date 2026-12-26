@@ -8,7 +8,7 @@ Full reference: <https://pastlantern.com/cli/> (also in [Français](https://past
 
 ## Upgrading to 1.0.2
 
-[Back up your library](https://pastlantern.com/cli/#backup) with your current version before updating from 1.0.0 or 1.0.1. Update every Mac that uses it. PastLantern may reopen the library at launch. The first time the app or `genealogyctl` opens it for writing, the library is upgraded in place. Earlier versions cannot open the upgraded library.
+PastLantern 1.0.2 automatically upgrades libraries from 1.0.0 or 1.0.1 the first time it opens them for writing. Use 1.0.2 or later on each Mac that opens the library.
 
 ## Install it
 
