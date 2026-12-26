@@ -6,6 +6,10 @@ You don’t need it to use PastLantern. It comes with the app, and it runs on yo
 
 Full reference: <https://pastlantern.com/cli/> (also in [Français](https://pastlantern.com/fr/cli/) and [简体中文](https://pastlantern.com/zh/cli/))
 
+## Upgrading to 1.0.2
+
+[Back up your library](https://pastlantern.com/cli/#backup) with your current version before updating from 1.0.0 or 1.0.1. Update every Mac that uses it. PastLantern may reopen the library at launch. The first time the app or `genealogyctl` opens it for writing, the library is upgraded in place. Earlier versions cannot open the upgraded library.
+
 ## Install it
 
 1. In PastLantern, open **Settings → Command Line** and choose **Install…**
@@ -95,15 +99,30 @@ genealogyctl research consistency
 genealogyctl completeness
 ```
 
-### Fix a mistake, undo, back up
+To resume a register search, use the work ID of the planned search. The command shows which positions you checked, which are unfinished and which you have yet to visit.
 
-Every change is kept in History, with what made it. Most changes can be undone in History; imports cannot. A backup holds the whole library, photos and documents included.
+```sh
+genealogyctl research register-progress PLAN_ID
+```
+
+### Undo a change
+
+History shows what made each change. Preview an undo before applying it. Imports cannot be undone.
 
 ```sh
 genealogyctl history --since 24h
 genealogyctl undo OPERATION_ID --preview
-genealogyctl library backup "/Volumes/Backup/Martin $(date +%Y-%m-%d)"
-genealogyctl library verify --documents
+```
+
+### Back up and restore
+
+A backup includes your photos and documents. Choose a destination that supports exclusive directory creation, such as an APFS volume. PastLantern refuses exFAT destinations for both operations. Restore creates a new library, leaving the original and the backup in place. Use a new folder name for each destination.
+
+```sh
+backup="/Volumes/Backup/Martin $(date +%Y-%m-%d)"
+genealogyctl library backup "$backup"
+genealogyctl library restore "$backup" ~/Documents/Restored.genealogylibrary
+genealogyctl library verify --library ~/Documents/Restored.genealogylibrary --documents
 ```
 
 ## With an AI agent
