@@ -148,7 +148,7 @@ PastLantern 1.0.2 automatically upgrades libraries from 1.0.0 or 1.0.1 the first
 - Records shown beside their transcription or translation.
 - More than 40 automatic checks, such as a death before a birth or a likely duplicate.
 - Open questions, research gaps and conflicts, to show what to look for next.
-- Suggestions wait for your review, and History tracks changes, with Undo for most edits (imports cannot be undone).
+- Suggestions wait for your review, and History tracks changes, with Undo for most edits (a published family-tree import cannot be undone).
 - Optional: connect your own AI assistant through MCP, or an AI agent through the command line.
 
 ## MCP server
@@ -197,7 +197,7 @@ MCP and command-line guides:
 
 ## Issues and feedback
 
-Report a bug in PastLantern, request a feature or flag a problem with these documents on the [Issues](https://github.com/lludo/PastLantern/issues) page. Getting-started answers are on [pastlantern.com/help](https://pastlantern.com/help/). Please never post your assistant token or private family details.
+Report a bug in PastLantern, request a feature or flag a problem with these documents on the [Issues](https://github.com/lludo/PastLantern/issues) page. For help getting started, see [pastlantern.com/help](https://pastlantern.com/help/). Please never post your assistant token or private family details.
 
 ## License
 
