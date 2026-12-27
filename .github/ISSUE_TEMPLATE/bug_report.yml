@@ -42,7 +42,7 @@ body:
     attributes:
       label: PastLantern version
       description: Use the version shown in the app, or on the GitHub Releases page.
-      placeholder: e.g. 1.0.1
+      placeholder: e.g. 1.0.2
     validations:
       required: true
   - type: input

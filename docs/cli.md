@@ -80,16 +80,29 @@ genealogyctl document import ~/Scans/wedding.jpg --title "The wedding in Lisieux
 genealogyctl document list --kind photo --order newest
 ```
 
-### Bring in or export a family tree
+### Bring in a family tree
 
-A GEDCOM or Gramps file is added in steps, so you can see what would change before anything does. Make a backup first: an import can’t be undone.
+A GEDCOM or Gramps file is added in steps, so you can see what would change before anything does. Each command prints the ID the next one needs: `source records` and `source review suggest` both take the packet ID from `source prepare`. Nothing joins your tree until the last command. Make a backup first: a published family-tree import can’t be undone.
 
 ```sh
-genealogyctl export ~/Desktop/for-paul --preset share
-genealogyctl export ~/Desktop/everything --format gramps-xml --copy-media
+genealogyctl source collection "Cousin Paul's tree"
+genealogyctl source import ~/Downloads/paul.ged --collection COLLECTION_ID
+genealogyctl source prepare ARTIFACT_ID
+genealogyctl source records PACKET_ID
+genealogyctl source review suggest PACKET_ID --actor "Me" --reason "Paul's tree"
+genealogyctl source review plan DRAFT_ID --actor "Me" --reason "Paul's tree" --output plan.json
+genealogyctl source review preview plan.json
+genealogyctl source review publish plan.json --approved
 ```
 
-`--preset share` prepares a copy you can give away: it leaves out living people and everything under a sensitive tag.
+### Export your tree
+
+GEDCOM is the format other genealogy apps read. `--preset share` prepares a copy you can give away: it leaves out living people and everything under a private tag. Add `--leave-out-private` to also leave out what an imported file marked as private.
+
+```sh
+genealogyctl export ~/Desktop/for-paul --preset share --leave-out-private
+genealogyctl export ~/Desktop/everything --format gramps-xml --copy-media
+```
 
 ### See what to look for next
 
@@ -116,7 +129,7 @@ genealogyctl call documentTrashState --set documentID=DOCUMENT_ID
 
 ### Undo a change
 
-History shows what made each change. Preview an undo before applying it. Imports cannot be undone.
+History shows what made each change. Preview an undo before applying it. A published family-tree import cannot be undone.
 
 ```sh
 genealogyctl history --since 24h
@@ -138,7 +151,7 @@ genealogyctl library verify --library ~/Documents/Restored.genealogylibrary --do
 
 Agents that work in Terminal, like Claude Code and Codex, can use the tool for you. An agent has the same access as you: it can read the whole library and make most changes without asking. Its provider may receive what it reads. Use one you trust, and make a backup first.
 
-What an agent changes is marked in History as made from the command line, so you can see it. Most changes can be undone in History; imports cannot.
+What an agent changes is marked in History as made from the command line, so you can see it. Most changes can be undone in History; a published family-tree import cannot.
 
 To choose what an assistant can read and approve each change yourself, connect it through [MCP](mcp.md) instead.
 

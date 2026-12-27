@@ -25,7 +25,7 @@
 <p align="center">
   <a href="https://github.com/lludo/PastLantern/releases/latest"><img src="https://img.shields.io/github/v/release/lludo/PastLantern?label=release&color=3f6b4a" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/macOS-26%2B%20%C2%B7%20Apple%20silicon-3f6b4a" alt="macOS 26 or later on Apple silicon">
-  <img src="https://img.shields.io/badge/English%20%C2%B7%20Fran%C3%A7ais%20%C2%B7%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-3f6b4a" alt="English, French and Simplified Chinese">
+  <img src="https://img.shields.io/badge/English%20%C2%B7%20Fran%C3%A7ais%20%C2%B7%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%20%C2%B7%20%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-3f6b4a" alt="English, French, Simplified Chinese and Traditional Chinese">
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@
 
 PastLantern finds the faces, checks the tree and shows what to look for next. Then, if you like, you can connect your own AI assistant.
 
-This repository holds the **public documentation** for PastLantern and **ready-to-copy configuration examples** for its built-in MCP server and command-line tool. It contains no application source code. The MCP server and the command-line tool are part of the PastLantern app; there is nothing to install from this repository.
+This repository holds the **public documentation** for PastLantern and **ready-to-copy configuration examples** for its built-in MCP server and command-line tool. It contains no application source code. The MCP server and the command-line tool are part of the PastLantern app; there is nothing to install from this repository. The app itself is proprietary: the [MIT License](LICENSE) covers only these documents and examples.
 
 ## A quick tour
 
@@ -129,14 +129,14 @@ This repository holds the **public documentation** for PastLantern and **ready-t
 
 ### Releases
 
-[PastLantern 1.0.2 for Mac](https://github.com/lludo/PastLantern/releases/tag/1.0.2) (build 46) adds a year-by-year Timeline, Quick Notes and guided research. The Documents tab is now called Artifacts. Read the [release notes](https://pastlantern.com/releases/) or browse [all Mac releases](https://github.com/lludo/PastLantern/releases).
+[PastLantern 1.0.2 for Mac](https://github.com/lludo/PastLantern/releases/tag/1.0.2) (build 46) adds a year-by-year Timeline, Quick Notes in more places and guided research. The Documents tab is now called Artifacts. Read the [release notes](https://pastlantern.com/releases/) or browse [all Mac releases](https://github.com/lludo/PastLantern/releases).
 
 PastLantern 1.0.2 automatically upgrades libraries from 1.0.0 or 1.0.1 the first time it opens them for writing. Use 1.0.2 or later on each Mac that opens the library.
 
 ## Requirements and pricing
 
 - macOS 26 or later on a Mac with Apple silicon.
-- Interface in English, French and Simplified Chinese.
+- Interface in English, French, Simplified Chinese and Traditional Chinese.
 - Free for trees of up to 20 people. Larger libraries can be tried in short sessions.
 - A one-time licence (US$20) removes the limit. No subscription. See [pricing](https://pastlantern.com/buy/).
 
@@ -148,7 +148,7 @@ PastLantern 1.0.2 automatically upgrades libraries from 1.0.0 or 1.0.1 the first
 - Records shown beside their transcription or translation.
 - More than 40 automatic checks, such as a death before a birth or a likely duplicate.
 - Open questions, research gaps and conflicts, to show what to look for next.
-- Suggestions wait for your review, and History tracks changes, with Undo for most edits (imports cannot be undone).
+- Suggestions wait for your review, and History tracks changes, with Undo for most edits (a published family-tree import cannot be undone).
 - Optional: connect your own AI assistant through MCP, or an AI agent through the command line.
 
 ## MCP server
@@ -197,7 +197,7 @@ MCP and command-line guides:
 
 ## Issues and feedback
 
-Report a problem with this documentation or an example on the [Issues](https://github.com/lludo/PastLantern/issues) page. For help with the app, see [pastlantern.com/help](https://pastlantern.com/help/). Please never post your assistant token or private family details.
+Report a bug in PastLantern, request a feature or flag a problem with these documents on the [Issues](https://github.com/lludo/PastLantern/issues) page. For help getting started, see [pastlantern.com/help](https://pastlantern.com/help/). Please never post your assistant token or private family details.
 
 ## License
 
