@@ -146,17 +146,20 @@ Privacy policy: <https://pastlantern.com/privacy/>
 | Starting a session | With `2026-07-28`, use `server/discover` and send `io.modelcontextprotocol/protocolVersion` and `io.modelcontextprotocol/clientCapabilities` in `params._meta` on every request. The three earlier versions start with `initialize`. |
 | Authentication | One token per assistant: `GENEALOGY_MCP_TOKEN` or `--token` for stdio, `Authorization: Bearer` for HTTP |
 | Permissions | `people`, `documents`, `documentImages`, `transcriptions`, `dna`, `propose` |
-| Limits | 30 proposals an hour, 200 changes per proposal, 500 changes waiting for review |
+| Limits | 30 proposals an hour, 200 changes per proposal, 500 changes waiting for review. Up to 16,384 characters for a note, 64 KB for a transcription and 50 MB for a file |
 
 These limits apply to the MCP connection. An agent that can also run Terminal commands (such as Claude Code or Codex) may be able to invoke `genealogyctl` directly with your full macOS user access.
 
-Assistants can also be managed from Terminal with `genealogyctl assistant add|confirm|list|change|revoke|log`; see <https://pastlantern.com/mcp/>.
+Assistants can also be managed from Terminal with `genealogyctl assistant add|confirm|list|change|revoke|log|proposals|accept|reject|undo`; see <https://pastlantern.com/mcp/>.
 
 ## Troubleshooting
 
 - **The assistant doesn’t list PastLantern:** quit the assistant completely and open it again. If it uses the address, check that PastLantern is open and *Let assistants connect through this app* is on.
 - **“No grant” or “unauthorized”:** the token is wrong or was replaced. Choose **New Token…** and copy the new setup.
 - **“PastLantern could not open the library”:** the library was moved or renamed; update the path after `--library`.
-- **Keychain prompt for “PastLantern assistant confirmations”:** check which app is asking for access, enter your Mac password, and approve only if you trust the request.
+- **Keychain prompt for “PastLantern assistant confirmations”:** the tool is checking that you approved this assistant. Check that the prompt names `genealogyctl`, then enter your Mac password and choose **Always Allow**.
+- **It says its access waits for you to confirm it:** the assistant was added or changed from Terminal. Choose **Confirm…** in Settings → Assistants.
+- **It worked, then stopped connecting:** if another app was using the port, PastLantern picked a new address. Settings → Assistants shows it. The address also stops when a free session with a tree of more than 20 people ends.
+- **It says someone is private, or finds no DNA or photos:** that is what you allowed. Change it in Settings → Assistants.
 
 More: <https://pastlantern.com/mcp/> · Help: <https://pastlantern.com/help/> (leave out your token and family details).
