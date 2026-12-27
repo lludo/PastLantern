@@ -80,16 +80,29 @@ genealogyctl document import ~/Scans/wedding.jpg --title "The wedding in Lisieux
 genealogyctl document list --kind photo --order newest
 ```
 
-### Bring in or export a family tree
+### Bring in a family tree
 
-A GEDCOM or Gramps file is added in steps, so you can see what would change before anything does. Make a backup first: an import can’t be undone.
+A GEDCOM or Gramps file is added in steps, so you can see what would change before anything does. Each command prints the ID the next one needs. For a Gramps file, add `--format gramps-xml` to `source prepare`. Make a backup first: an import can’t be undone.
+
+```sh
+genealogyctl source collection "Cousin Paul's tree"
+genealogyctl source import ~/Downloads/paul.ged --collection COLLECTION_ID
+genealogyctl source prepare ARTIFACT_ID
+genealogyctl source records PACKET_ID
+genealogyctl source review suggest PACKET_ID --actor "Me" --reason "Paul's tree"
+genealogyctl source review plan DRAFT_ID --actor "Me" --reason "Paul's tree" --output plan.json
+genealogyctl source review preview plan.json
+genealogyctl source review publish plan.json --approved
+```
+
+### Export your tree
+
+GEDCOM is the format other genealogy apps read. `--preset share` prepares a copy you can give away: it leaves out living people and everything under a private tag.
 
 ```sh
 genealogyctl export ~/Desktop/for-paul --preset share
 genealogyctl export ~/Desktop/everything --format gramps-xml --copy-media
 ```
-
-`--preset share` prepares a copy you can give away: it leaves out living people and everything under a sensitive tag.
 
 ### See what to look for next
 
