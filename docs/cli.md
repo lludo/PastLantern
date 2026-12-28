@@ -6,9 +6,9 @@ You don’t need it to use PastLantern. It comes with the app, and it runs on yo
 
 Full reference: <https://pastlantern.com/cli/> (also in [Dansk](https://pastlantern.com/da/cli/), [Deutsch](https://pastlantern.com/de/cli/), [Español](https://pastlantern.com/es/cli/), [Français](https://pastlantern.com/fr/cli/), [Italiano](https://pastlantern.com/it/cli/), [Nederlands](https://pastlantern.com/nl/cli/), [Norsk](https://pastlantern.com/nb/cli/), [Português (Brasil)](https://pastlantern.com/pt/cli/), [Svenska](https://pastlantern.com/sv/cli/) and [简体中文](https://pastlantern.com/zh/cli/))
 
-## Upgrading to 1.0.2
+## Upgrading to 1.1.0
 
-PastLantern 1.0.2 automatically upgrades libraries from 1.0.0 or 1.0.1 the first time it opens them for writing. Use 1.0.2 or later on each Mac that opens the library.
+PastLantern 1.1.0 opens 1.0.2 libraries directly. It automatically upgrades libraries from 1.0.0 or 1.0.1 the first time it opens them for writing. Use 1.0.2 or later on each Mac that opens an upgraded library.
 
 ## Install it
 
@@ -22,6 +22,10 @@ genealogyctl library status
 ```
 
 It follows the app’s updates. The same settings show its full path, for a script or an agent that needs it without installing anything.
+
+## Transcribe an exported session
+
+Run `genealogyctl document transcribe-session --help` to see how to create a timed transcript from an exported recording. Use `--participants-consented` only with everyone’s consent. See the [transcription options](https://pastlantern.com/cli/#command-document-transcribe-session).
 
 ## Before you start
 
@@ -52,7 +56,7 @@ genealogyctl research relationship PERSON_ID OTHER_ID
 
 ### Draw charts and write reports
 
-Save a family tree, a relationship, a life or DNA matches as a picture or a PDF. Charts and reports come in English, French or Chinese, with `--language`.
+Save a family tree, a relationship, a life or DNA matches as a picture or a PDF. Charts and reports are available in English, French, German, Spanish, Dutch, Swedish, Norwegian Bokmål, Danish, Italian, Brazilian Portuguese, Simplified Chinese and Traditional Chinese. Choose a language with `--language` (`en`, `fr`, `de`, `es`, `nl`, `sv`, `nb`, `da`, `it`, `pt-BR`, `zh-Hans` or `zh-Hant`).
 
 ```sh
 genealogyctl chart tree PERSON_ID --up 3 --output ~/Desktop/family.pdf

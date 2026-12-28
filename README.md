@@ -25,7 +25,7 @@
 <p align="center">
   <a href="https://github.com/lludo/PastLantern/releases/latest"><img src="https://img.shields.io/github/v/release/lludo/PastLantern?label=release&color=3f6b4a" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/macOS-26%2B%20%C2%B7%20Apple%20silicon-3f6b4a" alt="macOS 26 or later on Apple silicon">
-  <img src="https://img.shields.io/badge/English%20%C2%B7%20Fran%C3%A7ais%20%C2%B7%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%20%C2%B7%20%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-3f6b4a" alt="English, French, Simplified Chinese and Traditional Chinese">
+  <a href="https://pastlantern.com/releases/"><img src="https://img.shields.io/badge/languages-12-3f6b4a" alt="Available in 12 languages"></a>
 </p>
 
 <p align="center">
@@ -129,14 +129,14 @@ This repository holds the **public documentation** for PastLantern and **ready-t
 
 ### Releases
 
-[PastLantern 1.0.2 for Mac](https://github.com/lludo/PastLantern/releases/tag/1.0.2) (build 46) adds a year-by-year Timeline, Quick Notes in more places and guided research. The Documents tab is now called Artifacts. Read the [release notes](https://pastlantern.com/releases/) or browse [all Mac releases](https://github.com/lludo/PastLantern/releases).
+[PastLantern 1.1.0 for Mac](https://github.com/lludo/PastLantern/releases/tag/1.1.0) (build 47) lets you record a family conversation, replay it alongside the items you viewed and cite a passage. Transcribe on your Mac in one or more languages. When you transcribe again, PastLantern keeps your corrections and speaker assignments. Read the [release notes](https://pastlantern.com/releases/) or browse [all Mac releases](https://github.com/lludo/PastLantern/releases).
 
-PastLantern 1.0.2 automatically upgrades libraries from 1.0.0 or 1.0.1 the first time it opens them for writing. Use 1.0.2 or later on each Mac that opens the library.
+PastLantern 1.1.0 opens 1.0.2 libraries directly. It automatically upgrades libraries from 1.0.0 or 1.0.1 the first time it opens them for writing. Use 1.0.2 or later on each Mac that opens an upgraded library.
 
 ## Requirements and pricing
 
 - macOS 26 or later on a Mac with Apple silicon.
-- Interface in English, French, Simplified Chinese and Traditional Chinese.
+- Interface in English, French, German, Spanish, Dutch, Swedish, Norwegian Bokmål, Danish, Italian, Brazilian Portuguese, Simplified Chinese and Traditional Chinese.
 - Free for trees of up to 20 people. Larger libraries can be tried in short sessions.
 - A one-time licence (US$20) removes the limit. No subscription. See [pricing](https://pastlantern.com/buy/).
 
@@ -173,6 +173,7 @@ Full guide: [docs/cli.md](docs/cli.md) · <https://pastlantern.com/cli/>
 ## Privacy
 
 - Your library lives on your Mac, and no account is needed.
+- Recordings, the log of what you viewed and transcripts stay in your library and its backups. Speech is transcribed on your Mac. If you choose the optional multilingual model in **Settings → On-Device Models**, Hugging Face sees your IP address when you download it.
 - PastLantern works without an AI assistant. If you connect an assistant through MCP, you choose what it may read. An AI agent using the command-line tool (`genealogyctl`) can read your whole library and make most changes directly. In both cases, its provider may receive what it reads.
 - Privacy policy: <https://pastlantern.com/privacy/>
 
