@@ -9,7 +9,7 @@ PastLantern ships its own MCP (Model Context Protocol) server. The server is par
 - **Prompts for Claude and Codex:** <https://pastlantern.com/ai/>
 - **Command-line tool:** [cli.md](cli.md) · <https://pastlantern.com/cli/>
 
-PastLantern 1.0.2 automatically upgrades libraries from 1.0.0 or 1.0.1 the first time it opens them for writing. Use 1.0.2 or later on each Mac that opens the library. See the [1.0.2 release notes](https://pastlantern.com/releases/).
+PastLantern 1.1.0 opens 1.0.2 libraries directly. It automatically upgrades libraries from 1.0.0 or 1.0.1 the first time it opens them for writing. Use 1.0.2 or later on each Mac that opens an upgraded library. See the [1.1.0 release notes](https://pastlantern.com/releases/).
 
 ## Requirements
 
@@ -26,7 +26,7 @@ Once connected, your assistant can:
 - show how two people are related and list ancestors or descendants up to 12 generations;
 - search documents, read transcriptions, and look at document images and portraits, if you allow it;
 - summarise DNA matches and how they fit the tree, if you allow it;
-- draw family charts, relationship paths, timelines and DNA connection charts as images or PDFs, labelled in English, French, Simplified Chinese or Traditional Chinese;
+- draw family charts, relationship paths, timelines and DNA connection charts as images or PDFs, labelled in English, French, German, Spanish, Dutch, Swedish, Norwegian Bokmål, Danish, Italian, Brazilian Portuguese, Simplified Chinese and Traditional Chinese;
 - write a Markdown research report on one person;
 - **suggest** changes for you to review. An assistant connected through MCP cannot change your library directly: each proposal waits in Research → Review, where you accept, edit or reject it.
 
