@@ -183,6 +183,7 @@ Guides on the PastLantern website:
 - [Family history guides](https://pastlantern.com/guides/): all the guides in one place.
   - [Import a GEDCOM family tree on Mac](https://pastlantern.com/guides/import-gedcom/)
   - [Organize and identify old family photos](https://pastlantern.com/guides/old-family-photos/)
+  - [Record a family interview with old photos](https://pastlantern.com/guides/family-interviews/) · [En français](https://pastlantern.com/fr/guides/family-interviews/)
   - [Transcribe handwritten family records](https://pastlantern.com/guides/handwritten-records/)
 - [Help and FAQ](https://pastlantern.com/help/): download, getting started, backups, updates and connecting an AI assistant.
 - [Prompts for Claude, Codex and your family tree](https://pastlantern.com/ai/): what to type, how to check the answer, and how assistants and command-line agents differ on approvals and privacy.
