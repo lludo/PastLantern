@@ -124,6 +124,8 @@ genealogyctl research register-progress PLAN_ID
 
 ### Check the Trash before deleting files
 
+Check the full owner review before deleting anything. If you lost the reply to a move or restore, read the current state before trying again. A repeated request can return `revisionConflict` even if the first one succeeded.
+
 ```sh
 genealogyctl call documentTrashReview
 genealogyctl call documentTrashState --set documentID=DOCUMENT_ID
