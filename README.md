@@ -131,7 +131,7 @@ This repository holds the **public documentation** for PastLantern and **ready-t
 
 [PastLantern 1.1.0 for Mac](https://github.com/lludo/PastLantern/releases/tag/1.1.0) (build 47) lets you record a family conversation, replay it alongside the items you viewed and cite a passage. Transcribe on your Mac in one or more languages. When you transcribe again, PastLantern keeps your corrections and speaker assignments. Read the [release notes](https://pastlantern.com/releases/) or browse [all Mac releases](https://github.com/lludo/PastLantern/releases).
 
-PastLantern 1.1.0 opens 1.0.2 libraries directly. It automatically upgrades libraries from 1.0.0 or 1.0.1 the first time it opens them for writing. Use 1.0.2 or later on each Mac that opens an upgraded library.
+PastLantern opens libraries from earlier versions. The first time PastLantern 1.2.0 or later opens a library for writing, it upgrades it automatically. After that, earlier versions can’t open it. Use 1.2.0 or later on every Mac that opens the library.
 
 ## Requirements and pricing
 
