@@ -8,7 +8,7 @@ Full reference: <https://pastlantern.com/cli/> (also in [Dansk](https://pastlant
 
 ## Upgrading to 1.2.0
 
-PastLantern opens libraries from earlier versions. The first time PastLantern 1.2.0 or later opens a library for writing, it upgrades it automatically. After that, earlier versions can’t open it. Use 1.2.0 or later on every Mac that opens the library.
+Use PastLantern 1.2.0 or later on every Mac that opens your library. The first time the app or command-line tool opens the library for writing, it upgrades automatically. This can happen at launch. Older versions can’t open the upgraded library.
 
 ## Install it
 
@@ -52,6 +52,16 @@ genealogyctl research search-all "Lisieux" --kind places --kind documents
 genealogyctl research person PERSON_ID
 genealogyctl research relatives PERSON_ID --generations 8
 genealogyctl research relationship PERSON_ID OTHER_ID
+```
+
+### Find events in a place and the towns within it
+
+The gazetteer suggests places by name. To find events, use a place from your library. Replace `PLACE_ID` with the `placeID` from a search result. Include `enclosed=true` to see events in towns within a region, or leave it out for events at just that place.
+
+```sh
+genealogyctl call placeSuggestions --set text=Lisieux
+genealogyctl research search-all "Lisieux" --kind places
+genealogyctl call placeEvents --set place=PLACE_ID --set enclosed=true
 ```
 
 ### Draw charts and write reports

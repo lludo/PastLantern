@@ -44,7 +44,7 @@ This repository holds the **public documentation** for PastLantern and **ready-t
 ## A quick tour
 
 <p align="center">
-  <a href="assets/tour.mp4"><img src="assets/tour.webp" alt="A 20-second tour of PastLantern: the family tree, the library of records and photos, automatic checks, faces in a painting, a source passage and DNA connections" width="900"></a>
+  <a href="assets/tour.mp4"><img src="assets/tour.webp" alt="A short PastLantern tour showing the family tree, the library of records and photos, automatic checks, faces in a painting, a source passage and DNA connections" width="900"></a>
 </p>
 
 <p align="center"><sub>The same tour as a <a href="assets/tour.mp4">video</a>.</sub></p>
@@ -129,9 +129,9 @@ This repository holds the **public documentation** for PastLantern and **ready-t
 
 ### Releases
 
-[PastLantern 1.1.0 for Mac](https://github.com/lludo/PastLantern/releases/tag/1.1.0) (build 47) lets you record a family conversation, replay it alongside the items you viewed and cite a passage. Transcribe on your Mac in one or more languages. When you transcribe again, PastLantern keeps your corrections and speaker assignments. Read the [release notes](https://pastlantern.com/releases/) or browse [all Mac releases](https://github.com/lludo/PastLantern/releases).
+[PastLantern 1.2.0 for Mac](https://github.com/lludo/PastLantern/releases/tag/1.2.0) (build 48) lets you bookmark scenes in old films, identify the people you see and hear, and record a relative’s commentary as you watch. Organize records in nested boxes and collections in the Artifacts sidebar. Review your assistant’s suggestions one person at a time and browse a region’s towns beside the map. Read the [release notes](https://pastlantern.com/releases/) or browse [all Mac releases](https://github.com/lludo/PastLantern/releases).
 
-PastLantern opens libraries from earlier versions. The first time PastLantern 1.2.0 or later opens a library for writing, it upgrades it automatically. After that, earlier versions can’t open it. Use 1.2.0 or later on every Mac that opens the library.
+Use PastLantern 1.2.0 or later on every Mac that opens your library. The first time the app or command-line tool opens the library for writing, it upgrades automatically. This can happen at launch. Older versions can’t open the upgraded library.
 
 ## Requirements and pricing
 
