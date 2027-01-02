@@ -6,9 +6,9 @@ You don’t need it to use PastLantern. It comes with the app, and it runs on yo
 
 Full reference: <https://pastlantern.com/cli/> (also in [Dansk](https://pastlantern.com/da/cli/), [Deutsch](https://pastlantern.com/de/cli/), [Español](https://pastlantern.com/es/cli/), [Français](https://pastlantern.com/fr/cli/), [Italiano](https://pastlantern.com/it/cli/), [Nederlands](https://pastlantern.com/nl/cli/), [Norsk](https://pastlantern.com/nb/cli/), [Português (Brasil)](https://pastlantern.com/pt/cli/), [Svenska](https://pastlantern.com/sv/cli/) and [简体中文](https://pastlantern.com/zh/cli/))
 
-## Upgrading to 1.1.0
+## Upgrading to 1.2.0
 
-PastLantern 1.1.0 opens 1.0.2 libraries directly. It automatically upgrades libraries from 1.0.0 or 1.0.1 the first time it opens them for writing. Use 1.0.2 or later on each Mac that opens an upgraded library.
+PastLantern opens libraries from earlier versions. The first time PastLantern 1.2.0 or later opens a library for writing, it upgrades it automatically. After that, earlier versions can’t open it. Use 1.2.0 or later on every Mac that opens the library.
 
 ## Install it
 
