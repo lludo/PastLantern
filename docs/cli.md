@@ -124,7 +124,7 @@ genealogyctl research register-progress PLAN_ID
 
 ### Check the Trash before deleting files
 
-In 1.0.2, a review with `--exclude-tag` can report `hasWork: false` when saved work is hidden. Check the full owner review before deleting anything. If you lost the reply to a move or restore, read the current state before trying again. A repeated request can return `revisionConflict` even if the first one succeeded.
+Check the full owner review before deleting anything. If you lost the reply to a move or restore, read the current state before trying again. A repeated request can return `revisionConflict` even if the first one succeeded.
 
 ```sh
 genealogyctl call documentTrashReview
