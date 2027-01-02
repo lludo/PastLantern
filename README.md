@@ -95,7 +95,7 @@ This repository holds the **public documentation** for PastLantern and **ready-t
     <td width="50%" valign="top">
       <a href="https://pastlantern.com/#dna"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screens/dna-connections-dark.webp">
-  <img src="assets/screens/dna-connections-light.webp" alt="DNA matches drawn as connections to people in the tree">
+  <img src="assets/screens/dna-connections-light.webp" alt="The DNA connections map with Achilles selected and his confirmed matches on the right">
 </picture></a>
       <p><strong>Which branch do you share?</strong><br>Follow reported DNA matches back to the people in your tree.</p>
     </td>
